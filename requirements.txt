@@ -1,0 +1,6 @@
+streamlit         # 网页交互框架
+transformers      # 使用 ChemBERTa、BioBERT 语言模型
+torch             # 模型运行所需的 PyTorch 框架
+scikit-learn      # 逻辑回归模型、数据预处理等
+numpy             # 数值计算
+pandas            # 表格数据处理
